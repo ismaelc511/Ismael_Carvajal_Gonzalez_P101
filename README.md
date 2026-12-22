@@ -30,7 +30,6 @@ El centro vale **4** porque se reparte la suma de 20 entre cinco celdas. Cada bo
 
 1. Abre [Practica_P101.ipynb en Colab](https://colab.research.google.com/github/ismaelc511/Ismael_Carvajal_Gonzalez_P101/blob/main/Practica_P101.ipynb).
 2. Selecciona **Entorno de ejecución → Ejecutar todas**. Las celdas definen las funciones auxiliares antes de utilizarlas.
-3. Comprueba que la última celda muestra **✅ Todas las pruebas de average_matrix fueron superadas.**
 
 También puedes descargar el cuaderno y abrirlo en Jupyter con Python 3.10 o posterior. El código de la práctica utiliza únicamente la biblioteca estándar de Python.
 
@@ -60,4 +59,3 @@ El cuaderno incluye pruebas con `assert` para las funciones auxiliares y para el
 - Cálculo de esquinas, bordes e interiores sin incluir las diagonales.
 - Matrices rectangulares, vacías, de una sola fila, de una sola columna y de una única celda.
 - Independencia de las filas y conservación de la matriz de entrada.
-- Comparación de resultados decimales con `math.isclose` para admitir pequeñas diferencias de representación.
